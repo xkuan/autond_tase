@@ -1,0 +1,53 @@
+{
+  "llm": {
+    "provider": "codex",
+    "model": "gpt-6-luna",
+    "codex_home": "",
+    "codex_reasoning_effort": "medium"
+  },
+  "search": {
+    "population_size": 24,
+    "elite_size": 6,
+    "n_generations": 20,
+    "n_offspring": 16,
+    "enabled_operators": [
+      "e1",
+      "e2",
+      "mm1",
+      "mm2",
+      "mm3"
+    ],
+    "operator_weights": {
+      "e1": 1.0,
+      "e2": 1.0,
+      "mm1": 1.0,
+      "mm2": 1.0,
+      "mm3": 1.0
+    },
+    "operator_min_quota": 0,
+    "operator_schedule_explore_bias": 0.0,
+    "operator_schedule_exploit_bias": 0.0,
+    "use_reflection": false,
+    "use_crossover": true,
+    "use_diversity": true,
+    "protect_instance_champions": false,
+    "analysis_interval": 4,
+    "use_evolution_memory": true,
+    "offspring_max_workers": 8,
+    "use_elite_reevaluation": true
+  },
+  "final_test": {
+    "time_limit": 300,
+    "seed": 0,
+    "runs_per_instance": 5,
+    "run_workers": 60
+  },
+  "problem": "JSP",
+  "evaluation": {
+    "quick_evaluation_time_limit": 20,
+    "evaluation_time_limit": 90,
+    "instance_workers": 60,
+    "quick_runs_per_instance": 1,
+    "enable_disk_cache": false
+  }
+}
